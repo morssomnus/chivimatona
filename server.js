@@ -3,8 +3,8 @@ const axios = require('axios');
 const app = express();
 const port = process.env.PORT || 3000;
 
-const clientId = 'TU_CLIENT_ID';
-const clientSecret = 'TU_CLIENT_SECRET';
+const clientId = '42lgfmyfzc9kcurxi4wz9ydgp86z8y';
+const clientSecret = 'ermvllx5ld2dqzljlxtjc9y6lb06fl';
 let accessToken = '';
 
 const getAccessToken = async () => {
@@ -37,9 +37,13 @@ const getViewers = async (channelId) => {
   }
 };
 
+app.get('/', (req, res) => {
+  res.send('¡Bienvenido a la API de Twitch!');
+});
+
 app.get('/random-viewer', async (req, res) => {
   try {
-    const channelId = 'ID_DEL_CANAL';
+    const channelId = '76869800'; // ID del canal
     const viewers = await getViewers(channelId);
     if (viewers.length === 0) {
       return res.status(404).send('No se encontraron viewers');

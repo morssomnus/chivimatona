@@ -1,13 +1,12 @@
 {
-  "name": "random-viewer-api",
+  "name": "my-twitch-api",
   "version": "1.0.0",
-  "description": "API para seleccionar viewers aleatorios en Twitch",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.17.1",
-    "axios": "^0.21.1"
+    "axios": "^0.21.4"
   }
 }
