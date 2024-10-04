@@ -3,8 +3,8 @@ const axios = require('axios');
 const app = express();
 const port = process.env.PORT || 3000;
 
-const clientId = '42lgfmyfzc9kcurxi4wz9ydgp86z8y';
-const clientSecret = 'ermvllx5ld2dqzljlxtjc9y6lb06fl';
+const clientId = process.env.TWITCH_CLIENT_ID || '42lgfmyfzc9kcurxi4wz9ydgp86z8y';
+const clientSecret = process.env.TWITCH_CLIENT_SECRET || 'ermvllx5ld2dqzljlxtjc9y6lb06fl';
 let accessToken = '';
 
 const getAccessToken = async () => {
@@ -30,7 +30,7 @@ const getViewers = async (channelId) => {
         'Authorization': `Bearer ${accessToken}`
       }
     });
-    return response.data.data;
+    return response.data.data || [];
   } catch (error) {
     console.error('Error obteniendo viewers:', error);
     return [];
