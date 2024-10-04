@@ -13,8 +13,9 @@ const viewers = [
   '@thefelix7z7',
   '@xjavi106go',
   '@chivimatona',
-  '@idrakhari'
-  '@lat_frozen'
+  '@idrakhari',
+  '@lat_frozen',
+  '@NasheDM'
 ];
 
 app.get('/', (req, res) => {
