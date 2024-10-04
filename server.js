@@ -49,7 +49,7 @@ app.get('/random-viewer', async (req, res) => {
       return res.status(404).send('No se encontraron viewers');
     }
     const randomViewer = viewers[Math.floor(Math.random() * viewers.length)];
-    res.send(randomViewer);
+    res.send(randomViewer.user_name); // Enviar solo el nombre de usuario
   } catch (error) {
     console.error('Error obteniendo viewers:', error);
     res.status(500).send('Error interno del servidor');
