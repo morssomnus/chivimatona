@@ -4,7 +4,6 @@ const port = process.env.PORT || 3000;
 
 // Lista de viewers
 const viewers = [
-  '@anderr2_',
   '@freakypuffs',
   '@mors__somnus',
   '@ferrsanz',
