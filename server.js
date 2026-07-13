@@ -22,11 +22,11 @@ const viewers = [
   '@javixxx106',
   '@PistoloGaymer97',
   '@THE_EDEN08',
-  '@DS_P4ND4'
-  '@JOSUE_MELARA'
+  '@DS_P4ND4',
+  '@JOSUE_MELARA',
   '@tiogsx'
-  '@sailedlynx66377'
 ];
+
 
 app.get('/', (req, res) => {
   res.send('¡Bienvenido a la API de Twitch!');
