@@ -40,6 +40,11 @@ app.get('/random-viewer', (req, res) => {
   res.send(randomViewer); // Enviar solo el nombre de usuario
 });
 
+// Ruta por defecto (catch-all)
+app.use((req, res) => {
+  res.status(404).send("nadie le ha hecho caso");
+});
+
 app.listen(port, () => {
   console.log(`API escuchando en http://localhost:${port}`);
 });
