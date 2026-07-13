@@ -6,7 +6,9 @@ const port = process.env.PORT || 3000;
 const viewers = [
   '@freakypuffs',
   '@mors__somnus',
-  '@ferrsanz',
+  '@comemurlocs',
+  '@blindaddy76',
+  '@theevilsignal',
   '@gothiccxo_',
   '@shadowmato_',
   '@thefelix7z7',
@@ -14,11 +16,16 @@ const viewers = [
   '@chivimatona',
   '@idrakhari',
   '@lat_frozen',
+  '@elhotcakess',
   '@NasheDM',
   '@seyfat_',
   '@javixxx106',
-  '@bahamut_god',
+  '@PistoloGaymer97',
+  '@THE_EDEN08',
   '@DS_P4ND4'
+  '@JOSUE_MELARA'
+  '@tiogsx'
+  '@sailedlynx66377'
 ];
 
 app.get('/', (req, res) => {
